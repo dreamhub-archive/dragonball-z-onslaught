@@ -1,0 +1,1079 @@
+macro "macro"
+	elem 
+		name = "Center+REP"
+		command = ".center"
+	elem 
+		name = "Escape"
+		command = ".key_escape"
+	elem 
+		name = "Space"
+		command = ".key_space"
+	elem 
+		name = "West"
+		command = ".key_west"
+	elem 
+		name = "North"
+		command = ".key_north"
+	elem 
+		name = "East"
+		command = ".key_east"
+	elem 
+		name = "South"
+		command = ".key_south"
+	elem 
+		name = "0"
+		command = ".key_0"
+	elem 
+		name = "1"
+		command = ".key_1"
+	elem 
+		name = "2"
+		command = ".key_2"
+	elem 
+		name = "3"
+		command = ".key_3"
+	elem 
+		name = "4"
+		command = ".key_4"
+	elem 
+		name = "5"
+		command = ".key_5"
+	elem 
+		name = "6"
+		command = ".key_6"
+	elem 
+		name = "7"
+		command = ".key_7"
+	elem 
+		name = "8"
+		command = ".key_8"
+	elem 
+		name = "9"
+		command = ".key_9"
+	elem 
+		name = "A"
+		command = ".key_a"
+	elem 
+		name = "B"
+		command = ".key_b"
+	elem 
+		name = "C"
+		command = ".key_c"
+	elem 
+		name = "D"
+		command = ".key_d"
+	elem 
+		name = "E"
+		command = ".key_e"
+	elem 
+		name = "F"
+		command = ".key_f"
+	elem 
+		name = "G"
+		command = ".key_g"
+	elem 
+		name = "H"
+		command = ".key_h"
+	elem 
+		name = "I"
+		command = ".key_i"
+	elem 
+		name = "J"
+		command = ".key_j"
+	elem 
+		name = "K"
+		command = ".key_k"
+	elem 
+		name = "L"
+		command = ".key_l"
+	elem 
+		name = "M"
+		command = ".key_m"
+	elem 
+		name = "N"
+		command = ".key_n"
+	elem 
+		name = "O"
+		command = ".key_o"
+	elem 
+		name = "P"
+		command = ".key_p"
+	elem 
+		name = "Q"
+		command = ".key_q"
+	elem 
+		name = "R"
+		command = ".key_r"
+	elem 
+		name = "S"
+		command = ".key_s"
+	elem 
+		name = "T"
+		command = ".key_t"
+	elem 
+		name = "U"
+		command = ".key_u"
+	elem 
+		name = "V"
+		command = ".key_v"
+	elem 
+		name = "W"
+		command = ".key_w"
+	elem 
+		name = "X"
+		command = ".key_x"
+	elem 
+		name = "Y"
+		command = ".key_y"
+	elem 
+		name = "Z"
+		command = ".key_z"
+	elem 
+		name = "F1"
+		command = ".key_f1"
+	elem 
+		name = "F2"
+		command = ".key_f2"
+	elem 
+		name = "F3"
+		command = ".key_f3"
+	elem 
+		name = "F4"
+		command = ".key_f4"
+	elem 
+		name = "F5"
+		command = ".key_f5"
+	elem 
+		name = "F6"
+		command = ".key_f6"
+	elem 
+		name = "F7"
+		command = ".key_f7"
+	elem 
+		name = "F8"
+		command = ".key_f8"
+	elem 
+		name = "F9"
+		command = ".key_f9"
+	elem 
+		name = "F10"
+		command = ".key_f10"
+	elem 
+		name = "F11"
+		command = ".key_f11"
+	elem 
+		name = "F12"
+		command = ".key_f12"
+	elem 
+		name = "Any+UP"
+		command = "keyup [[*]]"
+
+
+menu "menu"
+	elem "Game"
+		name = "&Game"
+		command = ""
+		is-disabled = true
+		saved-params = "is-checked"
+	elem 
+		name = "&Client"
+		command = ".options"
+		category = "&Game"
+		saved-params = "is-checked"
+	elem 
+		name = "&Arena Scoreboard"
+		command = "Arena-Scoreboard"
+		category = "&Game"
+		saved-params = "is-checked"
+	elem "Options"
+		name = "&Options"
+		command = ""
+		is-disabled = true
+		saved-params = "is-checked"
+	elem 
+		name = "&PM Options"
+		command = "PMOptions"
+		category = "&Options"
+		saved-params = "is-checked"
+	elem 
+		name = "&Hide/Show Aura"
+		command = "HideShowAura"
+		category = "&Options"
+		saved-params = "is-checked"
+	elem 
+		name = "&Hidde/Show Chat"
+		command = "ToggleChat"
+		category = "&Options"
+		saved-params = "is-checked"
+	elem "Admin"
+		name = "Admin"
+		command = ""
+		is-disabled = true
+		saved-params = "is-checked"
+	elem 
+		name = "&Admin Pannel"
+		command = "AdminPannel"
+		category = "Admin"
+		saved-params = "is-checked"
+
+menu "browser"
+	elem 
+		name = "Close Browser"
+		command = ""
+		saved-params = "is-checked"
+	elem 
+		name = "Close"
+		command = "Close-Browser"
+		category = "Close Browser"
+		saved-params = "is-checked"
+
+
+window "MainWindow"
+	elem "MainWindow"
+		type = MAIN
+		pos = 291,0
+		size = 928x608
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		is-default = true
+		drop-zone = true
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Dragonball Z Union"
+		statusbar = false
+		can-resize = false
+		icon = 'Icons\\Hud\\SmallBanner.dmi'
+		macro = "macro"
+		menu = "menu"
+		outer-size = 944x667
+		outer-pos = 291,0
+		inner-size = 928x608
+		inner-pos = 8,51
+		screen-size = 1920x1040
+	elem "map"
+		type = MAP
+		pos = 0,0
+		size = 928x608
+		anchor1 = 0,0
+		anchor2 = 100,97
+		is-default = true
+		saved-params = "zoom;letterbox;zoom-mode"
+	elem "chatChild"
+		type = CHILD
+		pos = 0,388
+		size = 375x220
+		anchor1 = 0,97
+		anchor2 = -1,-1
+		background-color = none
+		is-visible = false
+		saved-params = "splitter"
+		left = "chatWindow"
+		is-vert = false
+	elem "otherhudWindowChild"
+		type = CHILD
+		pos = 788,571
+		size = 140x37
+		anchor1 = 100,97
+		anchor2 = -1,-1
+		background-color = none
+		is-visible = false
+		saved-params = "splitter"
+		left = "otherhudWindow"
+		is-vert = false
+	elem "creationChild"
+		type = CHILD
+		pos = 0,0
+		size = 928x608
+		anchor1 = 0,0
+		anchor2 = 100,100
+		background-color = none
+		is-visible = false
+		saved-params = "splitter"
+		left = "creationWindow"
+		is-vert = false
+	elem "bagChild"
+		type = CHILD
+		pos = 678,181
+		size = 250x370
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		is-visible = false
+		saved-params = "splitter"
+		left = "Bag"
+		is-vert = false
+	elem "terminalChild"
+		type = CHILD
+		pos = 364,80
+		size = 200x200
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		saved-params = "splitter"
+		left = "Terminal"
+		is-vert = false
+	elem "compass"
+		type = CHILD
+		pos = 736,0
+		size = 190x180
+		anchor1 = 100,0
+		anchor2 = 100,0
+		background-color = none
+		is-visible = false
+		saved-params = "splitter"
+		left = "questFinder"
+		is-vert = false
+	elem "hudChild"
+		type = CHILD
+		pos = 0,0
+		size = 230x82
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		is-visible = false
+		saved-params = "splitter"
+		left = "hudWindow"
+		is-vert = false
+	elem "questBookChild"
+		type = CHILD
+		pos = 598,384
+		size = 330x168
+		anchor1 = 100,100
+		anchor2 = -1,-1
+		background-color = none
+		is-visible = false
+		saved-params = "splitter"
+		left = "QuestBook"
+		is-vert = false
+	elem "npcWindowChild"
+		type = CHILD
+		pos = 256,93
+		size = 400x280
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		saved-params = ""
+		left = "NPCWindow"
+		is-vert = false
+	elem "shopChild"
+		type = CHILD
+		pos = 264,72
+		size = 360x296
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		saved-params = "splitter"
+		left = "ShopWindow"
+		is-vert = false
+
+window "NPCWindow"
+	elem "NPCWindow"
+		type = MAIN
+		pos = 291,0
+		size = 400x280
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		border = sunken
+		saved-params = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "npcBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 400x280
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "Terminal"
+	elem "Terminal"
+		type = MAIN
+		pos = 291,0
+		size = 200x200
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		outer-size = 214x214
+		outer-pos = 291,0
+		inner-size = 200x200
+		inner-pos = 7,7
+		screen-size = 1920x1040
+	elem "terminalbrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 200x200
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		saved-params = ""
+
+window "adminPannel"
+	elem "adminPannel"
+		type = MAIN
+		pos = 291,0
+		size = 640x480
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		border = sunken
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Admin Pannel"
+		statusbar = false
+		can-minimize = false
+		icon = 'Icons\\Hud\\SmallBanner.dmi'
+	elem "adminBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 640x480
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "arenaWindow"
+	elem "arenaWindow"
+		type = MAIN
+		pos = 291,0
+		size = 600x500
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Arena Scoreboard"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+	elem "arenaBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 600x500
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "characterSheet"
+	elem "characterSheet"
+		type = MAIN
+		pos = 291,0
+		size = 280x230
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+	elem "characterBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 280x230
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "chatWindow"
+	elem "chatWindow"
+		type = MAIN
+		pos = 291,0
+		size = 375x220
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "mainChat"
+		type = BROWSER
+		pos = 0,0
+		size = 375x220
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "createWindow"
+	elem "createWindow"
+		type = MAIN
+		pos = 0,0
+		size = 600x400
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Creation Window"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+	elem "creationBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 600x600
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "creationWindow"
+	elem "creationWindow"
+		type = MAIN
+		pos = 291,0
+		size = 928x608
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #ffffff
+		is-visible = false
+		saved-params = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		image-mode = center
+		keep-aspect = true
+	elem "label1"
+		type = LABEL
+		pos = 0,0
+		size = 928x608
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+		text = ""
+		image = 'Icons\\CreationIcons\\creatorScreen.png'
+	elem "Chatt"
+		type = BUTTON
+		pos = 0,640
+		size = 55x20
+		anchor1 = 0,97
+		anchor2 = -1,-1
+		font-family = "Calibri"
+		font-size = 8
+		font-style = "bold"
+		text-color = #ffffff
+		saved-params = "is-checked"
+		text = "World"
+		command = "Chat"
+		is-flat = true
+
+window "dropzenni"
+	elem "dropzenni"
+		type = MAIN
+		pos = 514,73
+		size = 300x300
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = ""
+		title = "Drop Zenni"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+		icon = 'Icons\\Hud\\SmallBanner.dmi'
+	elem "dzbrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 300x300
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "guildCreation"
+	elem "guildCreation"
+		type = MAIN
+		pos = 291,0
+		size = 400x330
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = ""
+		title = "Guild Creation"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+		icon = 'Icons\\Hud\\SmallBanner.dmi'
+	elem "gCreationBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 400x330
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "guildWindow"
+	elem "guildWindow"
+		type = MAIN
+		pos = 291,0
+		size = 500x550
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		is-visible = false
+		saved-params = ""
+		title = "Guild Page"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+		icon = 'Icons\\Hud\\SmallBanner.dmi'
+		outer-size = 516x589
+		outer-pos = 291,0
+		inner-size = 500x550
+		inner-pos = 8,31
+		screen-size = 1920x1040
+	elem "guildBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 500x550
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		saved-params = ""
+
+window "hudWindow"
+	elem "hudWindow"
+		type = MAIN
+		pos = 291,0
+		size = 230x82
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "hudBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 230x82
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+
+window "macrosWindow"
+	elem "macrosWindow"
+		type = MAIN
+		pos = 291,0
+		size = 573x449
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "MacrosWindow"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+		icon = 'Icons\\Hud\\SmallBanner.dmi'
+	elem "macrobrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 573x449
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "otherhudWindow"
+	elem "otherhudWindow"
+		type = MAIN
+		pos = 0,0
+		size = 140x37
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "otherhudBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 140x37
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+
+window "playerInfo"
+	elem "playerInfo"
+		type = MAIN
+		pos = 291,0
+		size = 300x380
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = ""
+		title = "Player Info"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+	elem "infoBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 300x380
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "pmoptions"
+	elem "pmoptions"
+		type = MAIN
+		pos = 291,0
+		size = 400x420
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		border = sunken
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "PM Options"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+	elem "pmbrowse"
+		type = BROWSER
+		pos = 0,0
+		size = 400x420
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "QuestBook"
+	elem "QuestBook"
+		type = MAIN
+		pos = 291,0
+		size = 330x168
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #ff7e7e
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		can-scroll = vertical
+		image-mode = center
+	elem "browser1"
+		type = BROWSER
+		pos = 0,0
+		size = 330x168
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #3399ff
+		saved-params = ""
+		auto-format = true
+
+window "Bag"
+	elem "Bag"
+		type = MAIN
+		pos = 291,0
+		size = 250x370
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #162625
+		border = sunken
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "Bag"
+		type = LABEL
+		pos = 0,0
+		size = 392x27
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-style = "bold"
+		text-color = #f7f7f7
+		background-color = #162625
+		is-disabled = true
+		saved-params = ""
+		text = "INVENTORY"
+	elem "items"
+		type = BROWSER
+		pos = 0,0
+		size = 250x370
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "ShopWindow"
+	elem "ShopWindow"
+		type = MAIN
+		pos = 291,0
+		size = 360x296
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #6c4e37
+		border = sunken
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "InfoShop"
+		type = LABEL
+		pos = 0,0
+		size = 368x24
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-style = "bold"
+		text-color = #f7f7f7
+		background-color = #162625
+		is-disabled = true
+		saved-params = ""
+		text = "SHOP NAME"
+	elem "items"
+		type = BROWSER
+		pos = 0,0
+		size = 360x296
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+	elem "button4"
+		type = BUTTON
+		pos = 0,0
+		size = 32x24
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "@Microsoft JhengHei UI"
+		font-size = 12
+		font-style = "bold"
+		text-color = #ffffff
+		background-color = #cb2525
+		saved-params = "is-checked"
+		text = ""
+		image = 'Icons\\Hud\\ShopExit.dmi'
+		command = "exitShop"
+
+window "questFinder"
+	elem "questFinder"
+		type = MAIN
+		pos = 291,0
+		size = 190x180
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		icon = 'Icons\\Hud\\SmallBanner.dmi'
+	elem "questFinderB"
+		type = BROWSER
+		pos = 0,0
+		size = 190x180
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+
+window "reportWindow"
+	elem "reportWindow"
+		type = MAIN
+		pos = 291,0
+		size = 350x420
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Report"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+	elem "reportBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 350x420
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "sagaWindow"
+	elem "sagaWindow"
+		type = MAIN
+		pos = 291,0
+		size = 350x260
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Sage List Window"
+		statusbar = false
+		can-minimize = false
+		can-resize = false
+	elem "sagaBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 350x260
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+
+window "techTree"
+	elem "techTree"
+		type = MAIN
+		pos = 291,0
+		size = 200x330
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+	elem "techTreeBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 200x330
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "techupdate"
+	elem "techupdate"
+		type = MAIN
+		pos = 0,0
+		size = 270x260
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		is-visible = false
+		saved-params = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+	elem "techupateBrowser"
+		type = BROWSER
+		pos = 0,0
+		size = 350x300
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		saved-params = ""
+
+window "Browser"
+	elem "Browser"
+		type = MAIN
+		pos = 291,0
+		size = 550x550
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #000000
+		is-visible = false
+		saved-params = "pos;size;is-maximized"
+		title = "DBZ Union Browser"
+		statusbar = false
+		can-resize = false
+		menu = "browser"
+	elem "Display"
+		type = LABEL
+		pos = 1,62
+		size = 551x22
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-style = "bold"
+		text-color = #ffffff
+		background-color = #000000
+		saved-params = ""
+		text = ""
+	elem "DefaultBrowser"
+		type = BROWSER
+		pos = 0,85
+		size = 550x465
+		anchor1 = 0,0
+		anchor2 = 100,100
+		is-default = true
+		saved-params = ""
+		auto-format = true
+	elem "Browser"
+		type = LABEL
+		pos = 1,1
+		size = 549x60
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = #000000
+		saved-params = ""
+		text = ""
+		image = 'Icons\\BrowserLogo.png'
+	elem "Home"
+		type = BUTTON
+		pos = 156,63
+		size = 60x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "Calibri"
+		font-style = "bold"
+		text-color = #ffffff
+		saved-params = "is-checked"
+		text = "Home"
+		image = 'Icons\\CreationIcons\\BlueB.dmi'
+		command = "Home"
+		is-flat = true
+	elem "Updates"
+		type = BUTTON
+		pos = 216,63
+		size = 60x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "Calibri"
+		font-style = "bold"
+		text-color = #ffffff
+		saved-params = "is-checked"
+		text = "Updates"
+		image = 'Icons\\CreationIcons\\BlueB.dmi'
+		command = "Updates"
+		is-flat = true
+	elem "Guide"
+		type = BUTTON
+		pos = 336,63
+		size = 60x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "Calibri"
+		font-style = "bold"
+		text-color = #ffffff
+		saved-params = "is-checked"
+		text = "Guide"
+		image = 'Icons\\CreationIcons\\GreenB.dmi'
+		command = "Guide"
+		is-flat = true
+	elem "Rules"
+		type = BUTTON
+		pos = 276,63
+		size = 60x20
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		font-family = "Calibri"
+		font-style = "bold"
+		text-color = #ffffff
+		saved-params = "is-checked"
+		text = "Rules"
+		image = 'Icons\\CreationIcons\\Redb.dmi'
+		command = "Rules"
+		is-flat = true
+

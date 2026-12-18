@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragonball Z Union Update Notes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 4px;
+            color: #bfdbfe;
+            transition: color 0.3s ease;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 60%;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        .section-title:hover {
+            color: #eff6ff;
+        }
+        .section-title:hover::after {
+            width: 100%;
+        }
+        .version-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 3px;
+            color: #f87171;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            transition: color 0.3s ease, transform 0.2s ease;
+            font-size: 1.125rem;
+        }
+        .version-title:hover {
+            color: #fecaca;
+            transform: translateY(-2px);
+        }
+        .version-title::after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #f87171;
+            transition: width 0.3s ease;
+        }
+        .version-title:hover::after {
+            width: 100%;
+        }
+        .subsection {
+            background-color: #1e293b;
+            padding: 0.875rem;
+            border-radius: 0.375rem;
+            margin-bottom: 1rem;
+            border-left: 3px solid #3b82f6;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .subsection:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+        }
+        .update-list li {
+            margin-bottom: 0.375rem;
+            line-height: 1.4;
+            font-size: 0.8125rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .update-list li:hover {
+            color: #a7f3d0;
+        }
+        .beta-list li {
+            margin-bottom: 0.375rem;
+            line-height: 1.4;
+            font-size: 0.8125rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+        .beta-list li:hover {
+            color: #e2e8f0;
+        }
+        .reported-by {
+            color: #a1b2c3;
+            font-style: italic;
+            font-size: 0.75rem;
+            font-weight: 400;
+        }
+        @media (max-width: 640px) {
+            body {
+                font-size: 13px;
+            }
+            .section-title {
+                font-size: 1.25rem;
+            }
+            .version-title {
+                font-size: 1rem;
+            }
+            .subsection {
+                padding: 0.75rem;
+            }
+            .update-list li,
+            .beta-list li {
+                font-size: 0.75rem;
+            }
+            .reported-by {
+                font-size: 0.6875rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 min-h-screen flex justify-center py-6">
+    <div class="max-w-3xl w-full px-4">
+        <h1 class="section-title mb-5">Update Notes</h1>
+        
+        <!-- Update Log - May 4, 2025 -->
+        <section>
+            <h2 class="version-title">Update Log - Version 1.0.4 - 05/04/2025</h2>
+
+            <div class="subsection">
+                <h3 class="text-yellow-400 font-semibold mb-1">New Features</h3>
+                <ul class="update-list list-disc ml-5 text-green-300">
+                    <li>Guild Wars system added:
+                        <ul class="list-disc ml-6">
+                            <li>Guild wars now start automatically every hour</li>
+                            <li>To win, guilds must enter the base, defeat defenders, and capture the terminal</li>
+                            <li>Controlling the terminal grants all guild members +10% EXP gain</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="subsection mt-4">
+                <h3 class="text-red-400 font-semibold mb-1">Bug Fixes</h3>
+                <ul class="update-list list-disc ml-5 text-green-300">
+                    <li>Fixed bug where players could power up while resting <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Quest window now stays locked in the bottom right when resizing the game <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Update Log - May 2, 2025 -->
+        <section>
+            <h2 class="version-title">Update Log - Version 1.0.3 - 05/02/2025</h2>
+            <div class="subsection">
+                <ul class="update-list list-disc ml-5 text-green-300">
+                    <li>Game Log now shows per-player messages instead of a shared global list <span class="reported-by">(Reported by: Index)</span></li>
+                    <li>Players can now only open their own profiles, not other players' <span class="reported-by">(Reported by: Zotiel)</span></li>
+                    <li>Macro system now supports movement keys (WASD/Arrow keys) <span class="reported-by">(Reported by: Zotiel)</span></li>
+                    <li>Implemented compass system for tracking active quests <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Revert verbs no longer work if the player is not transformed <span class="reported-by">(Reported by: Index)</span></li>
+                </ul>
+            </div>
+        </section>
+
+
+        <!-- Update Log - April 30, 2025 -->
+        <section>
+            <h2 class="version-title">Update Log - Version 1.0.2 - 04/30/2025</h2>
+            <div class="subsection">
+                <ul class="update-list list-disc ml-5 text-green-300">
+                    <li>Added indicator to show if clothes are purchased or cannot be bought <span class="reported-by">(Reported by: Index)</span></li>
+                    <li>Fixed Guild Admin verbs not functioning correctly <span class="reported-by">(Reported by: Index)</span></li>
+                    <li>Bank menu now displays the amount of money in the bank <span class="reported-by">(Reported by: Index)</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Update Log - April 29, 2025 -->
+        <section>
+            <h2 class="version-title">Update Log - Version 1.0.1 - 04/29/2025</h2>
+            <div class="subsection">
+                <ul class="update-list list-disc ml-5 text-green-300">
+                    <li>Clothing cost is now visible when buying clothes <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Added Saga List to track progression <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Shopkeepers and space pods now use interaction button instead of click <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Super Saiyan transformation is now blocked while flying <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Transformation is no longer possible while dead <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Menu buttons are properly aligned in fullscreen <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Transformation is now interrupted if the player is hit <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Report window now opens correctly <span class="reported-by">(Reported by: Index)</span></li>
+                    <li>Race selection now includes race descriptions <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>Fixed mobs freezing after relog during combat <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                    <li>“Illusion” skill now appears correctly under Macro Windows in Def skill tree <span class="reported-by">(Reported by: Reshi5000)</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Beta Testing Version 1.0.0 -->
+        <section>
+            <h2 class="version-title">Beta Testing - Version 1.0.0 - 04/24/2025</h2>
+            <div class="subsection">
+                <ul class="beta-list list-disc ml-5 text-gray-200">
+                    <li>Welcome to Dragonball Z Union Beta Testing! Enjoy playing!</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

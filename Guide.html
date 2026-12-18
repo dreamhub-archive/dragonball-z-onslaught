@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragonball Z Union Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0f172a;
+            color: #e5e7eb;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 6px;
+            color: #60a5fa;
+            font-size: 1.5rem;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 3px;
+            bottom: 0;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        .section-title:hover {
+            color: #bfdbfe;
+        }
+        .section-title:hover::after {
+            width: 100%;
+        }
+        .subsection-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 4px;
+            color: #93c5fd;
+            font-weight: 500;
+            font-size: 1.125rem;
+            transition: color 0.3s ease;
+            margin-bottom: 0.75rem;
+        }
+        .subsection-title::after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #60a5fa;
+            transition: width 0.3s ease;
+        }
+        .subsection-title:hover {
+            color: #dbeafe;
+        }
+        .subsection-title:hover::after {
+            width: 100%;
+        }
+        .nav-link {
+            position: relative;
+            font-size: 0.775rem;
+            color: #d1d5db;
+            padding: 0.25rem 0.5rem;
+            transition: color 0.2s ease, background-color 0.2s ease;
+            border-radius: 0.25rem;
+        }
+        .nav-link:hover {
+            color: #60a5fa;
+            background-color: rgba(59, 130, 246, 0.1);
+            box-shadow: 0 0 0 1px #3b82f6;
+        }
+        .subsection {
+            background-color: #1e293b;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin-bottom: 1.25rem;
+            border-left: 4px solid #3b82f6;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .subsection:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .stat-title {
+            color: #bfdbfe;
+            font-weight: 500;
+            font-size: 1rem;
+            margin-top: 0.75rem;
+            margin-bottom: 0.5rem;
+        }
+        p, ul {
+            font-size: 0.875rem;
+            line-height: 1.5;
+            color: #d1d5db;
+        }
+        ul {
+            margin-left: 1.25rem;
+        }
+        nav {
+            background-color: #1e293b;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #3b82f6;
+            margin-bottom: 1.5rem;
+        }
+        .max-w-2xl {
+            width: 100%;
+            padding: 0 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 min-h-screen flex justify-center py-8">
+    <div class="max-w-2xl w-full px-4">
+        <h1 class="text-3xl font-bold text-blue-400 mb-6"><center>Guide</center></h1>
+
+        <!-- Navigation -->
+        <nav class="bg-gray-800 rounded-lg p-3 mb-6">
+            <ul class="flex flex-wrap gap-3 justify-center">
+                <li><a href="#Basics" class="nav-link text-gray-300">Basics</a></li>
+                <li><a href="#Training" class="nav-link text-gray-300">Training</a></li>
+                <li><a href="#Quests" class="nav-link text-gray-300">Quests</a></li>
+                <li><a href="#Techniques" class="nav-link text-gray-300">Techniques</a></li>
+                <li><a href="#Transformations" class="nav-link text-gray-300">Transformations</a></li>
+                <li><a href="#PVP" class="nav-link text-gray-300">PVP</a></li>
+                <li><a href="#Guilds" class="nav-link text-gray-300">Guilds</a></li>
+            </ul>
+        </nav>
+
+        <!-- Basics Section -->
+        <section id="Basics">
+            <h2 class="section-title mb-4">Basics</h2>
+            <div class="subsection">
+                <h3 class="subsection-title">Primary Stats</h3>
+                <p class="stat-title">Powerlevel</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Acts as your life force. If it reaches 0 you will die.</li>
+                    <li>Can be raised through leveling and meditating.</li>
+                    <li>Can be regained by meditating or powering up.</li>
+                </ul>
+                <p class="stat-title">Ki</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Acts as fuel for ki and defense techniques.</li>
+                    <li>Can be raised through leveling and meditating.</li>
+                    <li>Can be regained by resting.</li>
+                </ul>
+                <p class="stat-title">Energy</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Acts as fuel for melee techniques.</li>
+                    <li>Can be raised through leveling.</li>
+                    <li>Can be regained by resting.</li>
+                </ul>
+                <p class="stat-title">Ki Power</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Determines the damage of ki techniques.</li>
+                    <li>Can be raised through spending attribute points on it or wishing.</li>
+                </ul>
+                <p class="stat-title">Strength</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Determines the damage of melee techniques.</li>
+                    <li>Can be raised through spending attribute points on it or wishing.</li>
+                </ul>
+                <p class="stat-title">Defense</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Determines the effectiveness of defense techniques. Reduces damage taken from attacks.</li>
+                    <li>Can be raised through spending attribute points on it or wishing.</li>
+                </ul>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">Training Stats</h3>
+                <p class="stat-title">Tech Points</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Can be spent in the Learn Technique list to learn new techniques.</li>
+                    <li>Gained every level.</li>
+                </ul>
+                <p class="stat-title">Training Points</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Can be spent in the Character Sheet to increase Ki Power, Strength, or Defense.</li>
+                    <li>Gained every level.</li>
+                </ul>
+                <p class="stat-title">Experience</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Must reach the maximum amount to level up.</li>
+                    <li>Gained by killing monsters, killing players, completing quests.</li>
+                </ul>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">Other Stats</h3>
+                <p class="stat-title">Zenni</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Can be spent on items. Will be lost upon death.</li>
+                    <li>Gained by killing monsters or players that have zenni.</li>
+                </ul>
+                <p class="stat-title">Banked Zenni</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Zenni that is deposited at a bank. Will not be lost upon death.</li>
+                    <li>Gained by depositing zenni at a bank.</li>
+                </ul>
+                <p class="stat-title">Coins</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Can be spent on items or used to gamble.</li>
+                    <li>Gained through gambling or from the coin machine.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Training Section -->
+        <section id="Training" class="mt-6">
+            <h2 class="section-title mb-4">Training</h2>
+            <div class="subsection">
+                <h3 class="subsection-title">Killing Monsters or Players</h3>
+                <p class="text-gray-200">Killing monsters or players that are around your level will reward you with experience. This is the primary form of training. Killing a monster that is above your level will reward bonus experience, however this is limited to 10 levels above your level. Killing monsters below your level will give less experience.</p>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">Killing Saga Monsters</h3>
+                <p class="text-gray-200">Monsters that represent characters from the series will offer bonus experience for the first time that you kill them.</p>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">Questing</h3>
+                <p class="text-gray-200">Completing quests that are located on various planets will reward you with experience based on the level of the quest.</p>
+            </div>
+        </section>
+
+        <!-- Quests Section -->
+        <section id="Quests" class="mt-6">
+            <h2 class="section-title mb-4">Quests</h2>
+            <div class="subsection">
+          
+                <div style="font-size: 14px; font-family: 'Poppins', sans-serif; line-height: 1.6;">
+                    <p class="text-gray-300 mb-1">• LvL 1: 🐰 <strong>First Rabbit Hunt</strong> – Policeman (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 3: 🌿 <strong>The Claws</strong> – Yamcha (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 4: ⛏️ <strong>Terror in Cave</strong> – Miner (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 6: 🏰 <strong>Old Foe Pilaf</strong> – Krillin (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 8: ❄️ <strong>Ice for Snow</strong> – Snow (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 14: 🗼 <strong>Muscle Tower</strong> – Village Chief (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 15: 🎖️ <strong>Red Ribbon Badges</strong> – Oolong (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 17: 👿 <strong>Commander Red</strong> – Puar (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 20: 🔮 <strong>Into the Future</strong> – Baba (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 25: 🦾 <strong>Metal Friends</strong> – Scientist (Vegeta)</p>
+                    <p class="text-gray-300 mb-1">• LvL 28: 🛸 <strong>Ancient Creatures</strong> – Scientist (Vegeta)</p>
+                    <p class="text-gray-300 mb-1">• LvL 30: 🐒 <strong>Saiyan Genocide</strong> – King Cold (Vegeta)</p>
+                    <p class="text-gray-300 mb-1">• LvL 34: 🎯 <strong>Leader Assassination</strong> – Cooler (Vegeta)</p>
+                    <p class="text-gray-300 mb-1">• LvL 39: 👽 <strong>Evil Namekians</strong> – Space Man (Namek)</p>
+                    <p class="text-gray-300 mb-1">• LvL 45: 👺 <strong>Frieza Henchmen</strong> – Dende (Namek)</p>
+                    <p class="text-gray-300 mb-1">• LvL 50: 🌀 <strong>Ginyu Force</strong> – Neil (Namek)</p>
+                    <p class="text-gray-300 mb-1">• LvL 55: 🔥 <strong>Frieza Wrath</strong> – Moori (Namek)</p>
+                    <p class="text-gray-300 mb-1">• LvL 60: 🌌 <strong>Dead Zone Invasion</strong> – Piccolo (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 65: ✉️ <strong>Ginyu Recruits</strong> – Space Man Mark (Frieza 79)</p>
+                    <p class="text-gray-300 mb-1">• LvL 69: 😱 <strong>Space Fear</strong> – Space Man Joe (Frieza 79)</p>
+                    <p class="text-gray-300 mb-1">• LvL 70: 👑 <strong>Tyrant Cooler</strong> – Space Man Jack (Frieza 79)</p>
+                    <p class="text-gray-300 mb-1">• LvL 72: ⏳ <strong>Fear From The Future</strong> – Trunks (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 76: ☣️ <strong>Biological Weapon</strong> – Tien (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 82: 🧊 <strong>Cold Evil</strong> – Eskimo Oliver (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 83: 🌫️<strong>Ice Terror</strong> – Eskimo Leo (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 86: 🌬️<strong>Frozen Overlords</strong> – Eskimo Emma (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 92: 🧙<strong>Great Wizzard</strong> – Vegeta (Earth)</p>
+                    <p class="text-gray-300 mb-1">• LvL 97: 🧠<strong>Majin Fallowers</strong> – Kaioshin (Kaioshin)</p>
+                    <p class="text-gray-300 mb-1">• LvL 103: 🔋<strong>Power Core</strong> – Scientist (M2)</p>
+                    <p class="text-gray-300 mb-1">• LvL 108: 📡<strong>Lost Dish</strong> – Scientist (M2)</p>
+                    <p class="text-gray-300 mb-1">• LvL 115: 💠<strong>Cybernetic Saibamen</strong> – Scientist (M2)</p>
+                    <p class="text-gray-300 mb-1">• LvL 121: 🛠️<strong>Factory Repair</strong> – Scientist (M2)</p>
+                    <p class="text-gray-300 mb-1">• LvL 127: 🌸<strong>Flower Of Hope</strong> – Scientist (M2)</p>
+                    <p class="text-gray-300 mb-1">• LvL 133: 🔦<strong>Metal Friend</strong> – Scientist (M2)</p>
+                    <p class="text-gray-300 mb-1">• LvL 140: 🤖<strong>Metalic Ruler</strong> – Scientist (M2)</p>
+                    <p class="text-gray-300 mb-1">• LvL 142: 🧫<strong>Mysterious Spores</strong> – Scientist (Bebi)</p>
+                    <p class="text-gray-300 mb-1">• LvL 143: 🍔<strong>Stolen Food</strong> – Scientist (Bebi)</p>
+                    <p class="text-gray-300 mb-1">• LvL 150: 🛡️<strong>Scale Armor</strong> – Scientist (Bebi)</p>
+                    <p class="text-gray-300 mb-1">• LvL 156: 🌡️<strong>Volcanic Ember</strong> – Scientist (Earth)</p>
+                    </div>
+            
+                  
+            </div>
+        </section>
+
+        <!-- Techniques Section -->
+        <section id="Techniques" class="mt-6">
+            <h2 class="section-title mb-4">Techniques</h2>
+            <div class="subsection">
+                <h3 class="subsection-title">Basic Info</h3>
+                <p class="text-gray-200">Techniques are located in the Tech tab once you learn them. To use a technique, simply click on it. You can set macros to assign keys to perform techniques.</p>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">Basic Techniques</h3>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Level 1 - Punch</li>
+                    <li>Level 1 - Rest</li>
+                    <li>Level 1 - Power Up</li>
+                    <li>Level 1 - Fly</li>
+                    <li>Level 7 - Sense</li>
+                    <li>Level 10 - Meditate</li>
+                    <li>Level 12 - Instant Transmission</li>
+                </ul>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">Other Techniques</h3>
+                <p class="text-gray-200">All other techniques are learned through leveling, questing, or the Learn Techniques button in your Techs tab.</p>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">Using Macros for Techniques</h3>
+                <p class="text-gray-200">You can assign macros to your techniques easily using the in-game macro panel:</p>
+                <ul class="list-decimal ml-5 text-gray-200">
+                    <li>Click the ⚙️ gear icon in the bottom-right corner of your screen.</li>
+                    <li>Select the "Keybinds / Macros" option from the menu.</li>
+                    <li>Browse through categories like "Passive attacks", "Ki attacks", etc.</li>
+                    <li>Find the technique you’ve learned and click the input field next to it.</li>
+                    <li>Press the key you want to bind (e.g. C, V, Q).</li>
+                    <li>Your command will be auto-linked to that key. You can use it in-game right away!</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Transformations Section -->
+        <section id="Transformations" class="mt-6">
+            <h´s2 class="section-title mb-4">Transformations</h2>
+            <div class="subsection">
+                <h3 class="subsection-title">Learning Transformations</h3>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Level 25 - Transformation 1</li>
+                    <li>Level 75 - Transformation 2</li>
+                    <li>Level 125 - Transformation 3</li>
+                    <li>Level 175 - Transformation 4</li>
+                </ul>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">Information</h3>
+                <p class="text-gray-200">Upon learning how to transform, click the Transform button in your Tech tab. As you enrage, when you reach the needed amount of rage you will transform. Transformations are not permanent, you simply click the Revert button in your Tech tab to return to your normal state.</p>
+            </div>
+        </section>
+
+        <!-- PVP Section -->
+        <section id="PVP" class="mt-6">
+            <h2 class="section-title mb-4">PVP</h2>
+            <div class="subsection">
+                <h3 class="subsection-title">Ranked PVP</h3>
+                <p class="text-gray-200">Upon reaching level 100, you can visit the Z-Mart on Earth and enable Ranked PVP. Ranked PVP allows you to show how you score against other players.</p>
+                <p class="text-gray-200">Once you have enabled Ranked PVP, you will gain PVP experience from killing other players who have also enabled it. If you are defeated by a player, you will lose PVP experience. If you gain enough PVP experience, you will level up. Losing too much PVP experience will cause your level to decrease.</p>
+                <p class="text-gray-200">Your PVP kills and deaths will also be recorded. Players are ranked in the PVP Scoreboard based on the number of kills they have.</p>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">The Arena</h3>
+                <p class="text-gray-200">Upon reaching level 100, you can enter the Arena Zone on Earth. The Arena allows for isolated battles and keeps records of your wins, loses, and dropouts.</p>
+                <p class="text-gray-200">The following cannot be used in the Arena:</p>
+                <ul class="list-disc ml-5 text-gray-200">
+                    <li>Fly</li>
+                    <li>Meditate</li>
+                    <li>Power Up</li>
+                </ul>
+                <p class="text-gray-200">You will not gain or lose PVP experience from Arena matches.</p>
+            </div>
+        </section>
+
+        <!-- Guilds Section -->
+        <section id="Guilds" class="mt-6">
+            <h2 class="section-title mb-4">Guilds</h2>
+            <div class="subsection">
+                <h3 class="subsection-title">Creating a Guild</h3>
+                <p class="text-gray-200">Upon reaching level 50, you can create a guild by visiting the Z-Mart on Earth and purchasing a charter for 300,000 Zenni. Once purchased, think of a name for your guild and contact Zane to have your guild formed. You must be at least level 35 to join a guild.</p>
+            </div>
+            <div class="subsection">
+                <h3 class="subsection-title">Guild Base</h3>
+                <p class="text-gray-200">The Guild Base is a building located on Earth. You must be in a guild to enter the base. If the base is owned, only the guild who owns the base may enter. The base will become vulnerable every even hour for 15 minutes, during which guilds can fight to capture the base.</p>
+                <p class="text-gray-200">Owning the Guild Base will increase your experience from killing monsters by 20% and increase your zenni and coin gains by 10%.</p>
+            </div>
+        </section>
+    </div>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9355d9f7297cb0c3',t:'MTc0NTUwMDMzNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+</body>
+</html>

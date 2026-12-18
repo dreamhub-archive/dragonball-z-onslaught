@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragonball Z Union</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 4px;
+            color: #93c5fd;
+            font-size: 1.25rem;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        .section-title:hover {
+            color: #dbeafe;
+        }
+        .section-title:hover::after {
+            width: 100%;
+        }
+        p {
+            font-size: 0.875rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 min-h-screen flex justify-center py-8">
+    <div class="max-w-md w-full px-4">
+        <h1 class="text-3xl font-bold text-blue-400 mb-6">Dragonball Z Union</h1>
+        
+        <h2 class="section-title mb-3">Staff</h2>
+        <p class="text-gray-300"><span class="font-medium">Owner:</span> Index (Phat T)</p>
+        <p class="text-gray-300"><span class="font-medium">Co-Owner:</span> Zotiel</p>
+        <p class="text-gray-300"><span class="font-medium">Game Helper:</span> -</p>
+
+        <h2 class="section-title mb-3 mt-6">Credits</h2>
+        <p class="text-gray-300"><span class="font-medium">Coding & Mapping:</span> Index (Phat T)</p>
+        <p class="text-gray-300"><span class="font-medium">Graphics:</span> Index (Phat T)</p>
+    </div>
+</body>
+</html>
