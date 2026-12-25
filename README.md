@@ -20,7 +20,7 @@ The environment opens as `dbz_union.dme` and the world announces itself as Drago
 | **Contents** | 11 source files · 1 map · 632 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/dragonball-z-onslaught
+https://atomixentertainment.org/dragonball-z-onslaught
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
